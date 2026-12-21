@@ -1,0 +1,48 @@
+# The Illager War
+
+Run **`/warband intel`** to see which factions are hunting you. Heat measures how much attention you've drawn. A grudge belongs to a particular survivor.
+
+## Factions
+
+| Faction | In a fight | Rival |
+| --- | --- | --- |
+| Black Horn | Closes quickly on distant targets | Pale Axe |
+| Pale Axe | Sends bruisers straight at the front line | Black Horn |
+| Red Ledger | Keeps marksmen and leaders in a firing line | Ash Banner |
+| Ash Banner | Brings marksmen and support closer and uses fire in raids | Red Ledger |
+| Iron Choir | Sends attackers wide around the flank | None |
+
+Kills in a faction's own territory draw more heat. Keeping out of trouble while online gives heat time to fade. Killing named members of a rival faction can also help. A rival patrol can intercept a revenge party or join a raid against the raiders.
+
+## Mansions and outposts
+
+A woodland mansion is a faction seat. Look for its **Warmarshal**. Even a resident already in a squad can become the leader. An equipped evoker can lead in place, and a resident you named keeps its name. Defeating the Warmarshal breaks the seat. Further cleanup kills there won't create fresh heat or grudges. The defeated seat stays broken after a restart.
+
+A pillager outpost is a camp. It has a garrison but no Warmarshal. By default the minimum [difficulty](https://github.com/Renasca-Studios/wiki/wiki/warband-difficulty) is 1.0 at seats and 0.50 at camps. Illager recruits keep custom weapons and their existing weapon drop chances. Warband can still fill an empty hand or enchant an ordinary matching weapon.
+
+## Survivors and revenge
+
+If a named illager escapes, it can lead a patrol back to the site of the fight. Check its scar with `/warband intel`. How you killed its allies can change the gear or resistance it brings next time.
+
+| Attack | Possible adaptation |
+| --- | --- |
+| Fire | Fire immunity |
+| Arrows | Projectile Protection helmet |
+| Melee | Knockback resistance |
+| Explosions | Blast Protection chestplate |
+
+Nearby participants can share the consequences. Grudges survive player death. A Game Master can [clear a faction's records](https://github.com/Renasca-Studios/wiki/wiki/warband-commands) for one player.
+
+## Bounty hunters
+
+High heat can bring a hunter carrying a crossbow and a sword. Watch for a weapon swap at close range, one revival, and a pause around corners. Hunters can reach high ground with wind charges or temporary pillars. The pillars expire.
+
+Hunters drop emeralds and XP bottles, with a chance at a golden apple, diamond or ominous bottle. Patrol captains and Warmarshals can leave faction banners.
+
+## Protecting animals during a raid
+
+Move pets and livestock away from the fight. If raiders can't find nearby villagers or iron golems, they can attack animals, including named, leashed and tamed ones. Set `raidPredationEnabled=false` to disable this behavior. High-omen raids can also bring a bounty hunter on the final wave.
+
+[Goat horns and golems](https://github.com/Renasca-Studios/wiki/wiki/warband-iron-golems) | [Faction settings](https://github.com/Renasca-Studios/wiki/wiki/warband-configuration#illager-war) | [Modded illagers and structures](https://github.com/Renasca-Studios/wiki/wiki/warband-compatibility)
+
+[View on the website](https://renasca-studios.github.io/wiki/warband/illager-war/) | [Warband](https://github.com/Renasca-Studios/wiki/wiki/warband)
