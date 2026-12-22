@@ -2,8 +2,6 @@
 
 **Hold Shift** over gear to see what each trait does. Stars show [rank](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-practice). A dodge chance tells you how often an effect might happen. A damage or healing percentage tells you how much changes.
 
-![Holding Shift shows the conditions, practice counts and cooldowns on a diamond chestplate](https://renasca-studios.github.io/wiki/ascendant-armory/images/armor-details.png)
-
 The tables show standard starting values at one star. Older gear, custom commands and optional Chaos gambling can give different values. Swords, axes, spears and maces use the melee pool. Bows, crossbows and tridents use the ranged pool.
 
 ## Charge

@@ -1,6 +1,8 @@
 # Ascendant Armory
 
-A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll have the option to finish the sword with [Cryoexecution](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-trait-synergies), dealing up to 25% more damage to slowed targets. You choose the final effect once you have four traits.
+A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll have the option to finish the sword with [Cryoexecution](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-trait-synergies), dealing up to 25% more damage to slowed targets. You choose the final effect once you have three traits.
+
+**Back up existing worlds before updating to 1.6.2.** [Four- and five-trait items convert permanently](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-tiers) on login or pickup. Each keeps three traits and locks in an Ascendant effect.
 
 ## Give your sword its first trait
 
@@ -12,18 +14,16 @@ A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll 
 
 ## What can I change?
 
-- **Add another trait.** Gear can hold up to four. Each positive trait can reach [five stars](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-practice), even if it’s the only one.
+- **Add another trait.** Gear can hold up to three. Each positive trait can reach [five stars](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-practice), even if it’s the only one.
 - **Replace just one.** A [Chaos Core](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#reroll) lets you pick which trait goes. The others keep their stars.
-- **Make it Ascendant.** At four traits, [spend one Ascension Core and 12 levels](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#make-it-ascendant) for a permanent effect. This locks all four traits. They can still earn stars.
+- **Make it Ascendant.** At three traits, [spend one Ascension Core and 12 levels](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#make-it-ascendant) for a permanent effect. This locks all three traits. They can still earn stars.
 - **Disenchant your gear.** Take the regular grindstone output to keep the item and its traits. [Salvage](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#salvage) destroys it for a refund.
 
 ## Read the inventory dots
 
-Look at the top left of the item icon. **One white, two cyan, three purple or four gold dots** count the traits. **Five red dots** mark a permanent Ascendant upgrade. The center dot marks the lock. The item still has four traits. [Hide the dots](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-configuration#anvil-and-gear) in your client settings.
+Look at the top left of the item icon. **One cyan, two magenta or three gold dots** count the traits. **Four red dots** mean the three traits and the Ascendant effect are locked. Held gear and worn armor sparkle in the same colors. [Hide the dots](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-configuration#anvil-and-gear) in your client settings.
 
-**Existing world?** Back it up before updating. [Five-trait gear converts automatically](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-tiers) to four traits and a permanent Ascendant effect.
-
-This guide covers **1.6.1** on Fabric 26.3, 26.4 and 26.4.1. See [installation](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-compatibility) for older versions or [upgrading to 1.6.1](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-tiers) for existing worlds.
+This guide covers **1.6.2** on Fabric 26.3, 26.4 and 26.4.1. See [installation](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-compatibility) for older versions.
 
 [Browse traits](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits) | [Find cores](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-loot-distribution) | [Advancements](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-advancements) | [Commands](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-commands) | [Settings](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-configuration)
 
