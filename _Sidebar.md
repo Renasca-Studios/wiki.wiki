@@ -3,7 +3,7 @@
 - [Regalia](https://github.com/Renasca-Studios/wiki/wiki/regalia)
 - [Ascendant Armory](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory)
 - [Afflicta](https://github.com/Renasca-Studios/wiki/wiki/afflicta)
-- [Lifelines](https://github.com/Renasca-Studios/wiki/wiki/lifelines)
+- [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight)
 - [Warband](https://github.com/Renasca-Studios/wiki/wiki/warband)
 - [Dreambound](https://github.com/Renasca-Studios/wiki/wiki/dreambound)
 - [Tamekind](https://github.com/Renasca-Studios/wiki/wiki/tamekind)

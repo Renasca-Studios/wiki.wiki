@@ -14,7 +14,7 @@
 
 [Brewing](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing) | [Combat](https://github.com/Renasca-Studios/wiki/wiki/afflicta-combat) | [Configuration](https://github.com/Renasca-Studios/wiki/wiki/afflicta-configuration) | [Mob attacks](https://github.com/Renasca-Studios/wiki/wiki/afflicta-mob-attacks)
 
-## [Lifelines](https://github.com/Renasca-Studios/wiki/wiki/lifelines)
+## [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight)
 
 See how much health a mob or another player has left. A bar appears above their head when they take damage or gain absorption.
 
