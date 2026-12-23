@@ -28,6 +28,6 @@ Each level lasts eight seconds. Drink a [Potion of Guard](https://github.com/Ren
 
 ## Axes and Exposed
 
-A fully charged axe hit strips one level of Bulwark. Disable a player's shield with that swing and an orange cracked shield appears above them. The next direct hit within four seconds ignores 15% of their armor. The icon shatters when that hit lands.
+A fully charged axe hit strips one level of Bulwark. Disable a player's shield with that swing and an orange cracked shield appears above them. The next direct hit within four seconds deals 25% more damage after armor and Resistance. This works even on unarmored targets. The icon shatters when that hit lands.
 
 [View on the website](https://renasca-studios.github.io/wiki/afflicta/combat/) | [Afflicta](https://github.com/Renasca-Studios/wiki/wiki/afflicta)
