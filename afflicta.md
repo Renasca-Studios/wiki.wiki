@@ -19,7 +19,7 @@ A wet target needs only two trident hits to trigger Overloaded. If a witch splas
 
 Throw a splash water bottle at a mob. Hit it twice with a trident while water drips from it. On the second hit, listen for the warning and watch the burst catch nearby enemies.
 
-Hold **Shift** over a trident, shield, axe or brewing ingredient for a hint.
+Hold **Shift** over a trident, axe or brewing ingredient for a hint.
 
 [Combat](https://github.com/Renasca-Studios/wiki/wiki/afflicta-combat) | [Brewing](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing) | [Mob attacks](https://github.com/Renasca-Studios/wiki/wiki/afflicta-mob-attacks) | [Setup](https://github.com/Renasca-Studios/wiki/wiki/afflicta-configuration)
 
