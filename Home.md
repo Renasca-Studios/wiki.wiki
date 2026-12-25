@@ -8,11 +8,15 @@
 
 ## [Ascendant Armory](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory)
 
-[Advancements](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-advancements) | [Anvil and grindstone](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics) | [Commands](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-commands) | [Install and compatibility](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-compatibility) | [Configuration](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-configuration) | [Core recipes](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-cores) | [Loot and drop rates](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-loot-distribution) | [Stars and practice](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-practice) | [Upgrading to 1.6.4](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-tiers) | [Ascendant upgrades](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-trait-synergies) | [Traits and curses](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits)
+[Advancements](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-advancements) | [Anvil and grindstone](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics) | [Commands](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-commands) | [Install and compatibility](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-compatibility) | [Configuration](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-configuration) | [Core recipes](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-cores) | [Loot and drop rates](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-loot-distribution) | [Stars and practice](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-practice) | [Upgrading to 1.6.5](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-tiers) | [Ascendant upgrades](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-trait-synergies) | [Traits and curses](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits)
 
 ## [Afflicta](https://github.com/Renasca-Studios/wiki/wiki/afflicta)
 
 [Brewing](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing) | [Combat](https://github.com/Renasca-Studios/wiki/wiki/afflicta-combat) | [Configuration](https://github.com/Renasca-Studios/wiki/wiki/afflicta-configuration) | [Mob attacks](https://github.com/Renasca-Studios/wiki/wiki/afflicta-mob-attacks)
+
+## [Player Combat Evolved](https://github.com/Renasca-Studios/wiki/wiki/player-combat-evolved)
+
+**Private preview for Fabric 26.3.** Both the client and the server need the mod. There’s no public download yet.
 
 ## [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight)
 

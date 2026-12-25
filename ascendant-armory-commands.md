@@ -21,6 +21,8 @@ These commands require gamemaster permission. Gear commands affect the selected 
 
 For example, `/ascensioncores trait set life_steal 0.04` sets a 4% base on an eligible weapon. Pass a positive amount for a curse or discount too. Armory applies the negative sign. Omitting the amount uses the standard value.
 
+Use `enfeeble` for the trait that applies Weakness. Existing commands using `shock` still work.
+
 Existing command blocks can still use `level get` and `level set` as aliases for `traits get` and `traits set`. For a single replacement in Survival, use a [Chaos Core](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#reroll).
 
 [View on the website](https://renasca-studios.github.io/wiki/ascendant-armory/commands/) | [Ascendant Armory](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory)

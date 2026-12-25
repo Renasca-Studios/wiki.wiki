@@ -3,6 +3,7 @@
 - [Regalia](https://github.com/Renasca-Studios/wiki/wiki/regalia)
 - [Ascendant Armory](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory)
 - [Afflicta](https://github.com/Renasca-Studios/wiki/wiki/afflicta)
+- [Player Combat Evolved](https://github.com/Renasca-Studios/wiki/wiki/player-combat-evolved)
 - [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight)
 - [Warband](https://github.com/Renasca-Studios/wiki/wiki/warband)
 - [Dreambound](https://github.com/Renasca-Studios/wiki/wiki/dreambound)
