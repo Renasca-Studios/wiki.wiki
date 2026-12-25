@@ -3,7 +3,7 @@
 ## I can see names through walls
 
 1. Check `/culltag stats` twice. If sweeps stay still, check that CullTag is enabled on the dedicated server.
-2. Stand within the default 32 blocks and leave spectator mode. Make sure the wall covers the name above the player's head.
+2. Stand within the default 64 blocks and leave spectator mode. Make sure the wall covers the name above the player's head.
 3. Try solid stone. Glass and ordinary ice are [transparent](https://github.com/Renasca-Studios/wiki/wiki/culltag-configuration#transparent-blocks). Fences can leave gaps.
 4. For a mob, check `cull_entity_nametags=true` and whether the entity reports a visible name.
 
@@ -19,6 +19,6 @@ Compare [average sweep times](https://github.com/Renasca-Studios/wiki/wiki/cullt
 
 ## Old scoreboard team
 
-CullTag 1.1.4 leaves `culltag_hidden` alone. Run `/team list culltag_hidden` and check other mods and team settings. Back up your world before removing a team.
+CullTag 1.1.5 leaves `culltag_hidden` alone. Run `/team list culltag_hidden` and check other mods and team settings. Back up your world before removing a team.
 
 [View on the website](https://renasca-studios.github.io/wiki/culltag/troubleshooting/) | [CullTag](https://github.com/Renasca-Studios/wiki/wiki/culltag)
