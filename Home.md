@@ -16,7 +16,7 @@
 
 ## [Player Combat Evolved](https://github.com/Renasca-Studios/wiki/wiki/player-combat-evolved)
 
-**Private preview for Fabric 26.3.** Both the client and the server need the mod. There’s no public download yet.
+**Private preview 0.1.0-alpha.26 for Fabric 26.3.** Both the client and the server need the mod. There’s no public download yet.
 
 ## [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight)
 

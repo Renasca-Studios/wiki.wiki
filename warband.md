@@ -6,6 +6,10 @@ Watch for [smoke and angry particles](https://github.com/Renasca-Studios/wiki/wi
 
 In **1.5.5**, [Vindicators](https://github.com/Renasca-Studios/wiki/wiki/warband-illager-war#vindicators) close in with their axes even when the rest of the patrol holds a firing line. Watch the captain as well as the crossbows.
 
+> **Private preview for Minecraft 26.3 (1.5.6)**
+>
+> When Warband arms a [zombie bruiser](https://github.com/Renasca-Studios/wiki/wiki/warband-zombies-and-drowned), swords and axes are equally likely. [Rival factions](https://github.com/Renasca-Studios/wiki/wiki/warband-illager-war#factions) can hurt each other in ambushes and raids. Nearby onlookers stay out of the feud. [Trapped mobs](https://github.com/Renasca-Studios/wiki/wiki/warband-multiplayer#fighting-near-a-teammate) keep their normal loot and XP.
+
 ## In a fight
 
 - [Lose a patrol](https://github.com/Renasca-Studios/wiki/wiki/warband-universal-behaviors) | [Pick out the leader](https://github.com/Renasca-Studios/wiki/wiki/warband-squad-system) | [Split a group's attention](https://github.com/Renasca-Studios/wiki/wiki/warband-multiplayer)

@@ -6,6 +6,10 @@ Sleep in a regular bed with 10 arrows. Find 54 more and split them between your 
 - Run `/dreambound preview` to check your last save. You can move saved gear between slots. Sleep again after renaming, enchanting or upgrading it.
 - Spent XP and durability stay spent.
 
+> **Private preview for Minecraft 26.3 (1.2.4)**
+>
+> On Goobers, **death costs all your XP**, even if you’ve just slept. There’s no XP in your grave or on the ground. Your checkpoint still protects saved gear, including gear with Curse of Binding. Binding alone can’t save a new item. [How the XP setting works](https://github.com/Renasca-Studios/wiki/wiki/dreambound-rules-and-edge-cases#xp)
+
 [How to save](https://github.com/Renasca-Studios/wiki/wiki/dreambound-how-it-works) | [What comes back](https://github.com/Renasca-Studios/wiki/wiki/dreambound-rules-and-edge-cases) | [Multiplayer](https://github.com/Renasca-Studios/wiki/wiki/dreambound-multiplayer) | [Troubleshooting](https://github.com/Renasca-Studios/wiki/wiki/dreambound-troubleshooting)
 
 ## Installation

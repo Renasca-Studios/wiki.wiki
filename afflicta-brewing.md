@@ -20,6 +20,6 @@ Start with water bottles and nether wart in a fueled brewing stand. Once you hav
 
 **Armored enemies**. Throw Etching before you attack. Corroded I lowers 20 armor points to 16. Corroded II lowers them to 12. The effect leaves health and equipment durability intact. Each level lasts six seconds from the hit that applied it. Milk clears both at once.
 
-**Trident fights**. Add gunpowder to a water bottle and splash the target before throwing your trident. You can combine Soaked with Corroded. Water leaves the armor penalty in place.
+**Trident fights**. Splash an armored target with Etching before your first jab. Corroded reduces their armor for six seconds. Each fully charged jab adds one level of Shock.
 
 [View on the website](https://renasca-studios.github.io/wiki/afflicta/brewing/) | [Afflicta](https://github.com/Renasca-Studios/wiki/wiki/afflicta)
