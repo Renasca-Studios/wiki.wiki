@@ -8,7 +8,7 @@ In **1.5.5**, [Vindicators](https://github.com/Renasca-Studios/wiki/wiki/warband
 
 > **Private preview for Minecraft 26.3 (1.5.6)**
 >
-> When Warband arms a [zombie bruiser](https://github.com/Renasca-Studios/wiki/wiki/warband-zombies-and-drowned), swords and axes are equally likely. [Rival factions](https://github.com/Renasca-Studios/wiki/wiki/warband-illager-war#factions) can hurt each other in ambushes and raids. Nearby onlookers stay out of the feud. [Trapped mobs](https://github.com/Renasca-Studios/wiki/wiki/warband-multiplayer#fighting-near-a-teammate) keep their normal loot and XP.
+> When Warband arms a [zombie bruiser](https://github.com/Renasca-Studios/wiki/wiki/warband-zombies-and-drowned), swords and axes are equally likely. [Rival factions](https://github.com/Renasca-Studios/wiki/wiki/warband-illager-war#factions) can hurt each other in ambushes and raids. Nearby onlookers stay out of the feud. [Trapped mobs](https://github.com/Renasca-Studios/wiki/wiki/warband-multiplayer#fighting-near-a-teammate) keep their normal loot and XP. [Crusades](https://github.com/Renasca-Studios/wiki/wiki/warband-illager-war#factions) larger than eight approach in two squads. Only the server needs Warband.
 
 ## In a fight
 

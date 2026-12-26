@@ -1,23 +1,25 @@
 # Afflicta
 
-Land three trident hits in eight seconds and lightning can jump to two more enemies. A guardian can turn the tables on you. Drink [Grounding](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing) before you dive.
+| Effect | Sources | Duration | What happens |
+| --- | --- | --- | --- |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/shock.png) **Shock** | Tridents, guardian beams, [Regalia](#regalia) | 8s per level | Level III deals 2 hearts of magic damage and arcs to two more enemies for 1½ and 1 heart. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/overloaded.png) **Overloaded** | Shock III | 1s | Marks the lightning strike. New hits can build Shock immediately. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/bulwark.png) **Bulwark** | Guard potions, armored vindicators, Regalia | 30s per level or one hit | The next hit that deals damage spends all levels to reduce damage by 25%, 50% or 75%. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/corroded.png) **Corroded** | Etching, witches, large slimes and magma cubes | 6s per level | Lowers armor by 20% at I or 40% at II. Leaves durability intact. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/exposed.png) **Exposed** | Axes that disable shields, Bodkin Ring | 4s or one hit | The next direct hit deals 25% more damage. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/marks.png) **Curse marks** | Endermen, dragon breath | 60s from last mark | Three marks apply Curse. Milk clears partial marks. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/curse.png) **Curse** | Three Curse marks | 60s per heart | Locks a heart of maximum health. Milk unlocks the oldest one. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/cough.png) **Spore Cough** | Touch a bogged’s spore cloud | 4s plus 4s per second inside | Stops sprinting immediately. Milk or honey clears the cough. |
 
-**Afflicta 0.1.0-alpha.16 for Fabric 26.3** is a private preview. There is no public download yet.
+**Afflicta 0.1.0-alpha.17 for Fabric 26.3** is a private preview. Servers running Afflicta check for the same version on every client. There is no public download yet.
 
-## What hit me?
-
-| Effect | What to do |
-| --- | --- |
-| ![](https://renasca-studios.github.io/wiki/afflicta/images/shock.png) **Shock** | Level III triggers lightning immediately. Each level expires after eight seconds. Use [Grounding](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing) to clear it sooner. |
-| ![](https://renasca-studios.github.io/wiki/afflicta/images/overloaded.png) **Overloaded** | Lightning just struck. The next hit can start building Shock immediately. |
-| ![](https://renasca-studios.github.io/wiki/afflicta/images/corroded.png) **Corroded** | Corroded I reduces armor by 20% and II by 40%. Wait six seconds per level or drink milk. |
-| ![](https://renasca-studios.github.io/wiki/afflicta/images/exposed.png) **Exposed** | Back away from the axe wielder until the cracked shield fades. The opening lasts four seconds. |
-| ![](https://renasca-studios.github.io/wiki/afflicta/images/marks.png) **Curse marks** | Dodge the next hit. Three marks lock a heart. Milk clears the marks and unlocks one heart. |
-| ![](https://renasca-studios.github.io/wiki/afflicta/images/cough.png) **Spore Cough** | No sprinting for 24 seconds. Drink milk or honey to clear it. |
+**Older worlds** may still contain Soaked. It has no effect. Water and rain no longer change Shock.
 
 ## Regalia
 
-With [Regalia beta.19](https://github.com/Renasca-Studios/wiki/wiki/afflicta-configuration#optional-mods), you can find [10 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta). The **Rampart Ring** grants Bulwark when you block. Wear **Iron Vow** to make it last twice as long and share it with a nearby ally.
+With [Regalia beta.20](https://github.com/Renasca-Studios/wiki/wiki/afflicta-configuration#optional-mods), you can find [11 rings and 2 amulets](https://renasca-studios.github.io/wiki/regalia/jewelry/?collection=afflicta). The **Rampart Ring** grants Bulwark when you block. Wear **Iron Vow** to make it last twice as long and share it with a nearby ally.
+
+Wear [Enamel](https://renasca-studios.github.io/wiki/regalia/jewelry/#enamel) to prevent new levels of Corroded. If you already have one level, it can’t climb to two while you wear the ring. The first level still lasts six seconds from the original hit.
 
 ## Try it yourself
 

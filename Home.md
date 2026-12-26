@@ -16,11 +16,11 @@
 
 ## [Player Combat Evolved](https://github.com/Renasca-Studios/wiki/wiki/player-combat-evolved)
 
-**Private preview 0.1.0-alpha.26 for Fabric 26.3.** Both the client and the server need the mod. There’s no public download yet.
+**Private preview 0.1.0-alpha.27 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight)
 
-See how much health a mob or another player has left. A bar appears above their head when they take damage or gain absorption.
+
 
 ## [Warband](https://github.com/Renasca-Studios/wiki/wiki/warband)
 

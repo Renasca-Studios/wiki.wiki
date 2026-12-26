@@ -8,7 +8,9 @@ A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll 
 >
 > Killing hits [build charge](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits#charge). If a kill fills the meter, the effect waits for a target that survives. For [Overcharge Damage](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits#weapons), hold a ready ranged weapon for one extra second before firing.
 >
-> This preview drops [Artifacts support](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-compatibility#other-integrations). Equipped artifacts no longer grant Armory bonuses.
+> [Searing](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits#weapons) adds 5% damage per star against targets already on fire. Only hits on burning hostiles train it. [Deadly Precision](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-trait-synergies) becomes Pursuit. Equipped artifacts no longer grant Armory bonuses.
+>
+> Servers require **Armory 1.6.6** on every client. The [grindstone](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#disenchant-your-gear) keeps your gear and traits. There’s no longer an option to destroy equipment for cores.
 >
 > **Emergency Healing** becomes [Low Health Guard or another unused trait](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits#armor). You keep your stars and progress. For healing after a hit, look for Regalia’s [Second Wind Ring](https://renasca-studios.github.io/wiki/regalia/jewelry/#second-wind).
 
@@ -25,7 +27,7 @@ A sword with **Frostbite** slows enemies. Add **Execution Damage** and you’ll 
 - **Add another trait.** Gear can hold up to three. Each positive trait can reach [four stars](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-practice), even if it’s the only one.
 - **Replace just one.** A [Chaos Core](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#reroll) lets you pick which trait goes. The others keep their stars.
 - **Make it Ascendant.** At three traits, [spend one Ascension Core and 12 levels](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#make-it-ascendant) for a permanent effect. This locks all three traits. They can still earn stars.
-- **Disenchant your gear.** Take the regular grindstone output to keep the item and its traits. [Salvage](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#salvage) destroys it for a refund.
+- **Disenchant your gear.** Take the [grindstone output](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#disenchant-your-gear) to keep the item and its traits.
 
 ## Read the inventory dots
 

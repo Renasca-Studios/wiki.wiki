@@ -17,7 +17,7 @@ Armory’s Shock is now [Enfeeble](https://github.com/Renasca-Studios/wiki/wiki/
 
 For example, a sword with Cryoexecution keeps Frostbite and Execution Damage even if they each have only one star. The highest-ranked remaining trait takes the last spot.
 
-Four red dots mark the permanent lock. You can still train, repair and enchant the gear. You can no longer reroll or donate its traits. [Salvage](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-anvil-mechanics#salvage) counts your active traits and preserves any existing fourth credit on converted gear.
+Four red dots mark the permanent lock. You can still train, repair and enchant the gear. You can no longer reroll or donate its traits.
 
 ## Example from an older world
 
@@ -25,7 +25,7 @@ The chestplate below has four traits. After conversion, it keeps Low Health Guar
 
 > **Private preview for Minecraft 26.3 (1.6.6)**
 >
-> On this chestplate, [Emergency Healing](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits#armor) becomes Natural Regeneration because the chestplate already has Low Health Guard. The two stars carry over.
+> On this chestplate, [Emergency Healing](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-traits#armor) becomes Natural Regeneration because the chestplate already has Low Health Guard. The two stars carry over. Weapons with Deadly Precision gain [Pursuit](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory-trait-synergies) and keep their traits, stars and Ascendant lock.
 
 ![A chestplate before conversion with three stars on Low Health Guard, two on Emergency Healing, one on Evasion and four on Effect Resist](https://renasca-studios.github.io/wiki/ascendant-armory/images/armor-ranks.png)
 
