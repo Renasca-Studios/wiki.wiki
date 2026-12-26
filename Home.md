@@ -12,7 +12,7 @@
 
 ## [Afflicta](https://github.com/Renasca-Studios/wiki/wiki/afflicta)
 
-[Brewing](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing) | [Combat](https://github.com/Renasca-Studios/wiki/wiki/afflicta-combat) | [Configuration](https://github.com/Renasca-Studios/wiki/wiki/afflicta-configuration) | [Mob attacks](https://github.com/Renasca-Studios/wiki/wiki/afflicta-mob-attacks)
+[Brewing](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing) | [Combat](https://github.com/Renasca-Studios/wiki/wiki/afflicta-combat) | [Configuration](https://github.com/Renasca-Studios/wiki/wiki/afflicta-configuration) | [Using Afflicta as a library](https://github.com/Renasca-Studios/wiki/wiki/afflicta-developers) | [Mob attacks](https://github.com/Renasca-Studios/wiki/wiki/afflicta-mob-attacks)
 
 ## [Player Combat Evolved](https://github.com/Renasca-Studios/wiki/wiki/player-combat-evolved)
 

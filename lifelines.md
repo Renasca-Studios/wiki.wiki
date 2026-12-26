@@ -1,3 +1,3 @@
-# Lifelines
+# Heartsight
 
-Lifelines is now called [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight).
+[Open the Heartsight guide](https://github.com/Renasca-Studios/wiki/wiki/heartsight).
