@@ -48,8 +48,6 @@ Four red clusters flash as the item becomes Ascendant. Four red dots on the icon
 
 Use a grindstone to remove ordinary enchantments. Take the output to keep the item, its traits and their progress. The grindstone leaves curse traits and your Ascendant choice in place.
 
-> **Private preview for Minecraft 26.3 (1.6.6)**
->
-> Armory removes salvage and its settings. The grindstone works as it does in vanilla. Disenchanting still gives the usual enchantment XP and keeps your Armory traits.
+Disenchanting gives the usual enchantment XP and keeps your Armory traits. Armory 1.6.6 removes the Salvage button and its settings.
 
 [View on the website](https://renasca-studios.github.io/wiki/ascendant-armory/anvil-mechanics/) | [Ascendant Armory](https://github.com/Renasca-Studios/wiki/wiki/ascendant-armory)
