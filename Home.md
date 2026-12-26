@@ -16,7 +16,7 @@
 
 ## [Player Combat Evolved](https://github.com/Renasca-Studios/wiki/wiki/player-combat-evolved)
 
-**Private preview 0.1.0-alpha.28 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
+**Private preview 0.1.0-alpha.29 for Fabric 26.3.** The server checks for the same version on every client before you join. There’s no public download yet.
 
 ## [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight)
 
