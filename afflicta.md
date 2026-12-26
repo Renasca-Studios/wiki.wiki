@@ -2,7 +2,8 @@
 
 | Effect | Source | Duration | What happens | How to remove |
 | --- | --- | --- | --- | --- |
-| ![](https://renasca-studios.github.io/wiki/afflicta/images/shock.png) **Shock** | Tridents, guardian beams, [Regalia](#regalia) | 8s per level | Shock deals no damage. At III, lightning hits you for 2 hearts and can jump twice for 1½ and 1 heart. Each jump adds one Shock. | No cure. Levels expire separately or clear when lightning strikes. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/shock.png) **Shock** | Tridents, guardian beams, [Regalia](#regalia) | 8s per level | Three levels trigger Overloaded. Shock itself deals no damage. | No cure. Each level expires separately or is spent at III. |
+| ![](https://renasca-studios.github.io/wiki/afflicta/images/overloaded.png) **Overloaded** | Shock III | 1s | Sparks and a rising crackle warn you. Lightning then hits for 2 hearts and can jump twice for 1½ and 1 heart. Each jump adds one Shock. | Ends when the bolt strikes. Move away from teammates before it lands. |
 | ![](https://renasca-studios.github.io/wiki/afflicta/images/bulwark.png) **Bulwark** | [Guard](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing), armored vindicators, Regalia | 30s per level, 60s with Iron Vow | The next damaging hit deals 25%, 50% or 75% less damage. | One damaging hit spends all levels. A full block keeps them. |
 | ![](https://renasca-studios.github.io/wiki/afflicta/images/corroded.png) **Corroded** | [Etching](https://github.com/Renasca-Studios/wiki/wiki/afflicta-brewing), witches, large slimes, magma cubes, Regalia | 6s per level | Lose 25% of your armor at I or 50% at II. Durability stays intact. | Drink milk or wait for each level to expire. |
 | ![](https://renasca-studios.github.io/wiki/afflicta/images/exposed.png) **Exposed** | Axe disables your shield, Bodkin Ring | 4s | The next direct hit deals 25% more damage. | The next direct hit spends it. It expires after 4s. |
