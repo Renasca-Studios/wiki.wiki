@@ -20,7 +20,7 @@
 
 ## [Heartsight](https://github.com/Renasca-Studios/wiki/wiki/heartsight)
 
-
+See how much health a mob or another player has left. A bar appears above their head when they take damage or gain absorption.
 
 ## [Warband](https://github.com/Renasca-Studios/wiki/wiki/warband)
 
